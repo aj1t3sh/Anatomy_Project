@@ -1,0 +1,187 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: anatomy_mongodb
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  chromadb:
+    image: chromadb/chroma:0.5.23
+    container_name: anatomy_chromadb
+    restart: unless-stopped
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      - IS_PERSISTENT=TRUE
+      - ANONYMIZED_TELEMETRY=FALSE
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/api/v1/heartbeat || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  auth_service:
+    build:
+      context: .
+      dockerfile: auth_service/Dockerfile
+    container_name: anatomy_auth_service
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - MONGO_DB_NAME=${MONGO_DB_NAME:-anatomy_viva_db}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-change-me-in-production-env}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  module_1_multimodal:
+    build:
+      context: .
+      dockerfile: module_1_multimodal/Dockerfile
+    container_name: anatomy_module_1
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - MONGO_DB_NAME=${MONGO_DB_NAME:-anatomy_viva_db}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-change-me-in-production-env}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - uploads_data:/app/uploads
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  module_2_transformers:
+    build:
+      context: .
+      dockerfile: module_2_transformers/Dockerfile
+    container_name: anatomy_module_2
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-change-me-in-production-env}
+      - MODULE2_CHECKPOINT_DIR=/app/module_2_transformers/checkpoints
+      - MODULE2_DATASET_DIR=/app/datasets/processed
+    volumes:
+      - ./module_2_transformers/checkpoints:/app/module_2_transformers/checkpoints
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8003/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  module_3_rag:
+    build:
+      context: .
+      dockerfile: module_3_rag/Dockerfile
+    container_name: anatomy_module_3
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - MONGO_DB_NAME=${MONGO_DB_NAME:-anatomy_viva_db}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-change-me-in-production-env}
+      - CHROMA_HOST=chromadb
+      - CHROMA_PORT=8000
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      chromadb:
+        condition: service_healthy
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8004/health')"]
+      interval: 20s
+      timeout: 10s
+      retries: 5
+
+  api_gateway:
+    build:
+      context: .
+      dockerfile: api_gateway/Dockerfile
+    container_name: anatomy_api_gateway
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - AUTH_SERVICE_URL=http://auth_service:8001
+      - MODULE1_SERVICE_URL=http://module_1_multimodal:8002
+      - MODULE2_SERVICE_URL=http://module_2_transformers:8003
+      - MODULE3_SERVICE_URL=http://module_3_rag:8004
+    ports:
+      - "8000:8000"
+    depends_on:
+      - auth_service
+      - module_1_multimodal
+      - module_2_transformers
+      - module_3_rag
+    networks:
+      - anatomy_internal
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: /api
+    container_name: anatomy_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - api_gateway
+    networks:
+      - anatomy_internal
+
+volumes:
+  mongo_data:
+  chroma_data:
+  uploads_data:
+
+networks:
+  anatomy_internal:
+    driver: bridge
