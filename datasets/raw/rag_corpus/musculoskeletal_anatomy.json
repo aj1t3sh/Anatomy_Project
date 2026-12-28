@@ -1,0 +1,82 @@
+[
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Rotator Cuff",
+    "page": 1,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The rotator cuff (musculotendinous shoulder cuff) stabilizes the humeral head dynamically within the shallow glenoid cavity during arm movements. Anatomical relations: comprises the supraspinatus, infraspinatus, teres minor, and subscapularis tendons wrapping the shoulder joint. Clinical correlation: supraspinatus tendon tearing impairs initiation of shoulder abduction and causes subacromial pain."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Anterior Cruciate Ligament",
+    "page": 2,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The anterior cruciate ligament (acl knee ligament) prevents anterior translation of the tibia relative to the femur and limits excessive knee rotation. Anatomical relations: runs obliquely from the anterior intercondylar area of the tibia to the medial aspect of the lateral femoral condyle. Clinical correlation: non-contact pivoting injury often tears the ligament and produces a positive anterior drawer test."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Carpal Tunnel",
+    "page": 3,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The carpal tunnel (wrist flexor canal) transmits nine digital flexor tendons and the median nerve from the forearm into the hand. Anatomical relations: is bounded dorsally by carpal bones and palmarly by the fibrous flexor retinaculum. Clinical correlation: compression of the median nerve causes numbness over the lateral three-and-a-half digits and thenar atrophy."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Femoral Neck",
+    "page": 4,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The femoral neck (proximal femur neck) transfers body weight from the hip joint to the femoral shaft while providing leverage for abductors. Anatomical relations: receives its main blood supply via retinacular branches of the medial circumflex femoral artery. Clinical correlation: displaced intracapsular fractures frequently disrupt blood supply and lead to avascular necrosis of the femoral head."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Achilles Tendon",
+    "page": 5,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The achilles tendon (calcaneal tendon) transmits force from the gastrocnemius and soleus muscles to produce strong plantarflexion of the foot. Anatomical relations: inserts onto the posterior surface of the calcaneal tuberosity. Clinical correlation: complete rupture produces sudden calf pain, inability to stand on tiptoes, and an abnormal Thompson test."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Intervertebral Disc",
+    "page": 6,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The intervertebral disc (spinal fibrocartilage pad) absorbs axial compressive shock and allows controlled flexion, extension, and rotation between vertebrae. Anatomical relations: contains a central gel-like nucleus pulposus surrounded by concentric rings of annulus fibrosus. Clinical correlation: posterolateral herniation commonly compresses the traversing spinal nerve root and produces radiculopathy."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Meniscus",
+    "page": 7,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The meniscus (knee fibrocartilage cushion) deepens the tibial articular surface, distributes joint loads, and enhances knee lubrication and stability. Anatomical relations: sits between the femoral condyles and tibial plateau with the medial meniscus firmly attached to the MCL. Clinical correlation: medial meniscal tears are more frequent and heal poorly in the avascular inner white zone."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Sternocleidomastoid",
+    "page": 8,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The sternocleidomastoid (cervical strap muscle) flexes the neck bilaterally and rotates the chin toward the opposite side when contracting unilaterally. Anatomical relations: runs from the sternum and clavicle to the mastoid process and is innervated by the spinal accessory nerve. Clinical correlation: unilateral spasm or shortening results in congenital or acquired torticollis tilting the head."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Inguinal Canal",
+    "page": 9,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The inguinal canal (oblique abdominal passage) transmits the spermatic cord in males or round ligament in females through the lower anterior abdominal wall. Anatomical relations: extends from the deep inguinal ring to the superficial inguinal ring just above the inguinal ligament. Clinical correlation: weakness of the posterior wall predisposes patients to direct inguinal hernias medial to inferior epigastric vessels."
+  },
+  {
+    "document": "Musculoskeletal Anatomy",
+    "section": "Deltoid Muscle",
+    "page": 10,
+    "source": "Curated Structured Anatomy JSON",
+    "license": "CC BY 4.0",
+    "content": "The deltoid muscle (shoulder cap muscle) abducts the arm from 15 to 90 degrees and assists flexion and extension of the glenohumeral joint. Anatomical relations: originates from the clavicle, acromion, and scapular spine and is supplied by the axillary nerve. Clinical correlation: surgical neck fracture of the humerus can injure the axillary nerve causing deltoid flattening and weak abduction."
+  }
+]

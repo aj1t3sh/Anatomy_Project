@@ -1,0 +1,29 @@
+## Trachea
+The trachea (windpipe) is a core structure of the Respiratory System. Function: It conducts air between the larynx and primary bronchi while remaining patent via C-shaped hyaline cartilage rings. Relations: It lies anterior to the esophagus and extends from C6 to the carina at the T4 to T5 sternal angle. Clinical note: deviated trachea can indicate tension pneumothorax shifting mediastinal structures away from the affected side.
+
+## Alveoli
+The alveoli (air sacs) is a core structure of the Respiratory System. Function: It provide the vast thin-walled surface area required for passive diffusion of oxygen and carbon dioxide. Relations: It are surrounded by dense pulmonary capillary networks and lined by type I and surfactant-secreting type II pneumocytes. Clinical note: deficiency of pulmonary surfactant in premature infants causes alveolar collapse and respiratory distress syndrome.
+
+## Diaphragm
+The diaphragm (thoracoabdominal partition) is a core structure of the Respiratory System. Function: It serves as the primary muscle of inspiration by contracting downward to expand thoracic volume. Relations: It separates the thoracic and abdominal cavities and receives motor innervation from the phrenic nerves C3 to C5. Clinical note: unilateral phrenic nerve injury causes paradoxical upward movement of the paralyzed hemidiaphragm during inspiration.
+
+## Right Main Bronchus
+The right main bronchus (right primary bronchus) is a core structure of the Respiratory System. Function: It delivers inhaled air from the tracheal carina directly to the three lobes of the right lung. Relations: It is wider, shorter, and more vertical than the left main bronchus. Clinical note: aspirated foreign bodies lodge much more frequently in the right main bronchus and inferior lobe.
+
+## Pleural Cavity
+The pleural cavity (intrapleural space) is a core structure of the Respiratory System. Function: It maintains negative intrapleural pressure and holds lubricating serous fluid so lungs glide smoothly. Relations: It lies between the visceral pleura adhering to lung tissue and the parietal pleura lining the thoracic wall. Clinical note: entry of air into this space produces a pneumothorax that collapses the ipsilateral lung.
+
+## Larynx
+The larynx (voice box) is a core structure of the Respiratory System. Function: It protects the lower airway during swallowing, regulates airflow, and produces phonation through vocal folds. Relations: It sits between the pharynx and trachea opposite cervical vertebrae C3 through C6. Clinical note: recurrent laryngeal nerve injury causes hoarseness or airway obstruction due to vocal fold paralysis.
+
+## Carina
+The carina (tracheal bifurcation ridge) is a core structure of the Respiratory System. Function: It marks the division of the trachea into right and left main bronchi and triggers a potent cough reflex. Relations: It is located at the level of the sternal angle around T4 to T5 and has dense sensory innervation. Clinical note: widening and blunting of the carina on imaging suggests subcarinal lymphadenopathy or left atrial enlargement.
+
+## Epiglottis
+The epiglottis (elastic laryngeal lid) is a core structure of the Respiratory System. Function: It folds posteriorly during swallowing to divert food and liquids toward the esophagus instead of the airway. Relations: It is a leaf-shaped elastic cartilage attached to the inner aspect of the thyroid cartilage. Clinical note: acute epiglottitis causes rapid supraglottic swelling, stridor, and life-threatening airway compromise.
+
+## Pulmonary Hilum
+The pulmonary hilum (lung root gateway) is a core structure of the Respiratory System. Function: It transmits the main bronchus, pulmonary vessels, bronchial vessels, lymphatics, and nerves into each lung. Relations: It lies on the mediastinal surface of the lung encircled by a cuff of pleural reflection. Clinical note: enlarged hilar shadows on chest radiographs may reflect sarcoidosis, lymphoma, or primary lung carcinoma.
+
+## Paranasal Sinuses
+The paranasal sinuses (pneumatic skull cavities) is a core structure of the Respiratory System. Function: It lighten the facial skeleton, humidify inspired air, and contribute resonance to speech. Relations: It surround the nasal cavity within the frontal, maxillary, ethmoid, and sphenoid bones and drain into meatuses. Clinical note: obstruction of the maxillary sinus ostium predisposes patients to persistent bacterial sinusitis.

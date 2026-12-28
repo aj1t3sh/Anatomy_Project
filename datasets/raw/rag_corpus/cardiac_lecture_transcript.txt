@@ -1,0 +1,6 @@
+Section 1: Heart Valves Review
+[00:00:30] Welcome to today's cardiovascular viva review. Remember the mitral valve guards the left atrioventricular orifice and prevents backflow from the left ventricle into the left atrium during ventricular systole.
+[00:01:45] The tricuspid valve performs the analogous role on the right side between the right atrium and right ventricle.
+
+Section 2: Conduction System
+[00:03:00] Electrical excitation begins at the sinoatrial node in the upper posterior right atrium, then pauses briefly at the atrioventricular node inside the triangle of Koch so atrial contraction completes before ventricular ejection.
