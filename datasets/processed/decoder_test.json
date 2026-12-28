@@ -1,0 +1,218 @@
+[
+  {
+    "context": "The student explained the function of the portal vein.",
+    "followup": "Which two major venous trunks unite behind the pancreatic neck to form the portal vein?",
+    "body_system": "Digestive System",
+    "structure": "portal vein"
+  },
+  {
+    "context": "The student explained the function of the larynx.",
+    "followup": "What voice or airway symptom arises following unilateral recurrent laryngeal nerve injury?",
+    "body_system": "Respiratory System",
+    "structure": "larynx"
+  },
+  {
+    "context": "The student explained the function of the alveoli.",
+    "followup": "How does reduced surfactant alter surface tension and lung compliance inside the alveoli?",
+    "body_system": "Respiratory System",
+    "structure": "alveoli"
+  },
+  {
+    "context": "During the viva, the student described the diaphragm and its thoracoabdominal partition.",
+    "followup": "What respiratory deficit results from a complete lesion of the right phrenic nerve?",
+    "body_system": "Respiratory System",
+    "structure": "diaphragm"
+  },
+  {
+    "context": "The candidate outlined how the mitral valve prevents backflow of oxygenated blood from the left ventricle into the left atrium during ventricular systole.",
+    "followup": "What hemodynamic consequence occurs when the mitral valve fails to close completely during systole?",
+    "body_system": "Cardiovascular System",
+    "structure": "mitral valve"
+  },
+  {
+    "context": "During the viva, the student described the larynx and its voice box.",
+    "followup": "What voice or airway symptom arises following unilateral recurrent laryngeal nerve injury?",
+    "body_system": "Respiratory System",
+    "structure": "larynx"
+  },
+  {
+    "context": "The candidate outlined how the loop of henle establishes the hyperosmotic medullary gradient through countercurrent multiplication to concentrate urine.",
+    "followup": "How does inhibiting the thick ascending limb impair the kidney's ability to concentrate urine?",
+    "body_system": "Renal System",
+    "structure": "loop of henle"
+  },
+  {
+    "context": "The candidate outlined how the gallbladder stores and concentrates hepatic bile before releasing it into the duodenum in response to cholecystokinin.",
+    "followup": "Which gastrointestinal hormone triggers gallbladder contraction after a fatty meal?",
+    "body_system": "Digestive System",
+    "structure": "gallbladder"
+  },
+  {
+    "context": "The candidate outlined how the medulla oblongata regulates vital autonomic centers for respiration, heart rate, blood pressure, swallowing, and vomiting.",
+    "followup": "Why does occlusion of the posterior inferior cerebellar artery cause crossed pain and temperature deficits?",
+    "body_system": "Nervous System",
+    "structure": "medulla oblongata"
+  },
+  {
+    "context": "The student explained the function of the renal cortex.",
+    "followup": "Why do patients with advanced chronic kidney disease frequently develop normocytic anemia?",
+    "body_system": "Renal System",
+    "structure": "renal cortex"
+  },
+  {
+    "context": "The student explained the function of the ureter.",
+    "followup": "At which three anatomical narrowings are kidney stones most likely to become impacted?",
+    "body_system": "Renal System",
+    "structure": "ureter"
+  },
+  {
+    "context": "During the viva, the student described the proximal convoluted tubule and its pct renal segment.",
+    "followup": "Why does proximal tubular necrosis rapidly impair sodium bicarbonate and glucose recovery?",
+    "body_system": "Renal System",
+    "structure": "proximal convoluted tubule"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the aortic valve.",
+    "followup": "Why does severe aortic stenosis lead to concentric hypertrophy of the left ventricular wall?",
+    "body_system": "Cardiovascular System",
+    "structure": "aortic valve"
+  },
+  {
+    "context": "During the viva, the student described the anterior cruciate ligament and its acl knee ligament.",
+    "followup": "What knee instability finding appears on physical examination after an anterior cruciate ligament tear?",
+    "body_system": "Musculoskeletal System",
+    "structure": "anterior cruciate ligament"
+  },
+  {
+    "context": "The student explained the function of the sciatic nerve.",
+    "followup": "Which muscular weakness results when the common fibular component of the sciatic nerve is damaged?",
+    "body_system": "Nervous System",
+    "structure": "sciatic nerve"
+  },
+  {
+    "context": "The candidate outlined how the intervertebral disc absorbs axial compressive shock and allows controlled flexion, extension, and rotation between vertebrae.",
+    "followup": "Why do lumbar disc herniations usually occur posterolaterally rather than straight posteriorly?",
+    "body_system": "Musculoskeletal System",
+    "structure": "intervertebral disc"
+  },
+  {
+    "context": "The candidate outlined how the right main bronchus delivers inhaled air from the tracheal carina directly to the three lobes of the right lung.",
+    "followup": "Why are aspirated foreign objects more likely to enter the right bronchial tree?",
+    "body_system": "Respiratory System",
+    "structure": "right main bronchus"
+  },
+  {
+    "context": "During the viva, the student described the juxtaglomerular apparatus and its renin regulatory complex.",
+    "followup": "How does decreased afferent arteriolar perfusion activate the renin-angiotensin-aldosterone system?",
+    "body_system": "Renal System",
+    "structure": "juxtaglomerular apparatus"
+  },
+  {
+    "context": "The candidate outlined how the pancreas secretes bicarbonate and digestive enzymes into the duodenum while releasing insulin and glucagon into blood.",
+    "followup": "Why does a mass in the head of the pancreas typically cause painless jaundice early in its course?",
+    "body_system": "Digestive System",
+    "structure": "pancreas"
+  },
+  {
+    "context": "The candidate outlined how the choroid plexus produces the majority of cerebrospinal fluid that cushions the brain and regulates chemical homeostasis.",
+    "followup": "What condition develops when cerebrospinal fluid flow is blocked at the cerebral aqueduct?",
+    "body_system": "Nervous System",
+    "structure": "choroid plexus"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the liver.",
+    "followup": "Which vascular pressure change explains the formation of esophageal varices in cirrhosis?",
+    "body_system": "Digestive System",
+    "structure": "liver"
+  },
+  {
+    "context": "During the viva, the student described the medulla oblongata and its myelencephalon.",
+    "followup": "Why does occlusion of the posterior inferior cerebellar artery cause crossed pain and temperature deficits?",
+    "body_system": "Nervous System",
+    "structure": "medulla oblongata"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the pancreas.",
+    "followup": "Why does a mass in the head of the pancreas typically cause painless jaundice early in its course?",
+    "body_system": "Digestive System",
+    "structure": "pancreas"
+  },
+  {
+    "context": "The candidate outlined how the tricuspid valve prevents retrograde blood flow from the right ventricle into the right atrium during systole.",
+    "followup": "Which clinical sign appears in the jugular veins during severe tricuspid regurgitation?",
+    "body_system": "Cardiovascular System",
+    "structure": "tricuspid valve"
+  },
+  {
+    "context": "The candidate outlined how the deltoid muscle abducts the arm from 15 to 90 degrees and assists flexion and extension of the glenohumeral joint.",
+    "followup": "What sensory loss accompanies axillary nerve injury after a proximal humeral fracture?",
+    "body_system": "Musculoskeletal System",
+    "structure": "deltoid muscle"
+  },
+  {
+    "context": "The student explained the function of the carpal tunnel.",
+    "followup": "Which hand muscles undergo wasting in prolonged untreated carpal tunnel syndrome?",
+    "body_system": "Musculoskeletal System",
+    "structure": "carpal tunnel"
+  },
+  {
+    "context": "The candidate outlined how the epiglottis folds posteriorly during swallowing to divert food and liquids toward the esophagus instead of the airway.",
+    "followup": "Why does acute inflammation of the epiglottis present as an immediate airway emergency?",
+    "body_system": "Respiratory System",
+    "structure": "epiglottis"
+  },
+  {
+    "context": "The candidate outlined how the meniscus deepens the tibial articular surface, distributes joint loads, and enhances knee lubrication and stability.",
+    "followup": "Why does the inner avascular region of the medial meniscus have limited healing capacity?",
+    "body_system": "Musculoskeletal System",
+    "structure": "meniscus"
+  },
+  {
+    "context": "During the viva, the student described the sinoatrial node and its pacemaker node.",
+    "followup": "What happens to the ventricular heart rate if the sinoatrial node stops firing?",
+    "body_system": "Cardiovascular System",
+    "structure": "sinoatrial node"
+  },
+  {
+    "context": "During the viva, the student described the choroid plexus and its csf secretory epithelium.",
+    "followup": "What condition develops when cerebrospinal fluid flow is blocked at the cerebral aqueduct?",
+    "body_system": "Nervous System",
+    "structure": "choroid plexus"
+  },
+  {
+    "context": "The student explained the function of the corpus callosum.",
+    "followup": "What functional consequence occurs when communication across the corpus callosum is interrupted?",
+    "body_system": "Nervous System",
+    "structure": "corpus callosum"
+  },
+  {
+    "context": "During the viva, the student described the deltoid muscle and its shoulder cap muscle.",
+    "followup": "What sensory loss accompanies axillary nerve injury after a proximal humeral fracture?",
+    "body_system": "Musculoskeletal System",
+    "structure": "deltoid muscle"
+  },
+  {
+    "context": "The candidate outlined how the left anterior descending artery supplies oxygenated blood to the anterior left ventricle and anterior two-thirds of the interventricular septum.",
+    "followup": "Which region of the interventricular septum becomes ischemic after proximal anterior descending artery occlusion?",
+    "body_system": "Cardiovascular System",
+    "structure": "left anterior descending artery"
+  },
+  {
+    "context": "During the viva, the student described the interventricular septum and its ventricular partition.",
+    "followup": "What hemodynamic shunt develops across an unrepaired membranous ventricular septal defect?",
+    "body_system": "Cardiovascular System",
+    "structure": "interventricular septum"
+  },
+  {
+    "context": "The student explained the function of the proximal convoluted tubule.",
+    "followup": "Why does proximal tubular necrosis rapidly impair sodium bicarbonate and glucose recovery?",
+    "body_system": "Renal System",
+    "structure": "proximal convoluted tubule"
+  },
+  {
+    "context": "During the viva, the student described the gallbladder and its bile storage sac.",
+    "followup": "Which gastrointestinal hormone triggers gallbladder contraction after a fatty meal?",
+    "body_system": "Digestive System",
+    "structure": "gallbladder"
+  }
+]

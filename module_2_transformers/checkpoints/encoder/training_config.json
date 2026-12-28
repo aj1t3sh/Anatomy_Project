@@ -1,0 +1,15 @@
+{
+  "d_model": 96,
+  "n_layers": 2,
+  "n_heads": 4,
+  "d_ff": 192,
+  "max_len": 48,
+  "dropout": 0.15,
+  "learning_rate": 0.003,
+  "batch_size": 16,
+  "epochs": 35,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss_function": "CrossEntropyLoss (sum of body_system + difficulty)",
+  "seed": 42
+}

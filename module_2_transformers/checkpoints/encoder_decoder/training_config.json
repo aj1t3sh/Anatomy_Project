@@ -1,0 +1,16 @@
+{
+  "d_model": 128,
+  "n_layers": 2,
+  "n_heads": 4,
+  "d_ff": 256,
+  "max_src_len": 80,
+  "max_tgt_len": 48,
+  "dropout": 0.12,
+  "learning_rate": 0.0025,
+  "batch_size": 16,
+  "epochs": 60,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss_function": "Seq2Seq CrossEntropyLoss (teacher-forced revision notes)",
+  "seed": 42
+}

@@ -1,0 +1,43 @@
+{
+  "model_name": "AnatomySeq2SeqTransformer (Encoder-Decoder Transformer)",
+  "architecture": "Bidirectional Encoder + Causal Decoder + Cross-Attention + Sinusoidal PE + Tied Output Projection",
+  "device": "cpu",
+  "parameters": 818944,
+  "vocab_size": 1218,
+  "training_duration_seconds": 12.42,
+  "final_train_loss": 0.9862,
+  "best_val_loss": 2.1123,
+  "test_metrics": {
+    "test_loss": 1.9684,
+    "test_perplexity": 7.159,
+    "avg_token_f1": 0.3877,
+    "avg_rouge_l": 0.3531
+  },
+  "sample_predictions": [
+    {
+      "input": "Students studying the pneumatic skull cavities should recall that it lighten the facial skeleton, humidify inspired air, and contribute resonance to speech. Its key anatomical relationship is that it surround the nasal cavity within the frontal, maxillary, ethmoid, and sphenoid bones and drain into meatuses. Pathology matters because obstruction of the maxillary sinus ostium predisposes patients to persistent bacterial sinusitis.",
+      "prediction": "revision note: the paranasal sinuses lighten the vast thin-walled surface sinusitis and respiratory resonance to speech. clinically, gallstone impaction; clinically, displaced drains between the maxillary sinus ostium predisposes patients to persistent",
+      "reference": "Revision Note: The paranasal sinuses lighten the facial skeleton, humidify inspired air, and contribute resonance to speech; clinically, obstruction of the maxillary sinus ostium predisposes patients to persistent bacterial sinusitis."
+    },
+    {
+      "input": "The internal capsule (also referred to as the subcortical white matter tract) belongs to the Nervous System. Anatomically, it passes between the thalamus and caudate nucleus medially and the lentiform nucleus laterally. Its primary role is that it carries dense ascending sensory and descending corticospinal motor fibers between the cortex and brainstem. Clinically, a small lacunar infarct in the posterior limb produces pure contralateral hemiparesis.",
+      "prediction": "revision note: the internal capsule carries dense ascending sensory and descending corticospinal motor fibers between the cortex and brainstem; clinically, a small lacunar infarct in the proximal small lacunar infarct in the posterior",
+      "reference": "Revision Note: The internal capsule carries dense ascending sensory and descending corticospinal motor fibers between the cortex and brainstem. Clinically, a small lacunar infarct in the posterior limb produces pure contralateral hemiparesis."
+    },
+    {
+      "input": "In the Nervous System, the medulla oblongata links the pons above with the spinal cord at the foramen magnum and contains the pyramidal decussation. It is essential because it regulates vital autonomic centers for respiration, heart rate, blood pressure, swallowing, and vomiting. During clinical exams remember that lateral medullary syndrome produces dysphagia, vertigo, ipsilateral Horner syndrome, and crossed sensory loss.",
+      "prediction": "revision note: the stomach mechanically churns food and secretes hydrochloric acid, amino, amino, and pepsinogen. clinically, dysmetria, vertigo of parietal fluid outflow syndrome with periumbilical, ipsilateral lung.",
+      "reference": "Revision Note: medulla oblongata (Nervous System): regulates vital autonomic centers for respiration, heart rate, blood pressure, swallowing, and vomiting. Key clinical note: lateral medullary syndrome produces dysphagia, vertigo, ipsilateral Horner syndrome, and crossed sensory loss."
+    },
+    {
+      "input": "The celiac trunk (also referred to as the foregut arterial axis) belongs to the Digestive System. Anatomically, it arises anteriorly from the abdominal aorta at the level of T12 immediately below the aortic hiatus. Its primary role is that it supplies oxygenated arterial blood to the abdominal foregut including stomach, liver, gallbladder, and spleen. Clinically, compression by the median arcuate ligament can cause postprandial epigastric pain and weight loss.",
+      "prediction": "revision note: the stomach mechanically churns food and secretes hydrochloric acid, intrinsic factor, and synthesizes erythropoietin. clinically, and synthesizes erythropoietin test test test test test.",
+      "reference": "Revision Note: The celiac trunk supplies oxygenated arterial blood to the abdominal foregut including stomach, liver, gallbladder, and spleen. Clinically, compression by the median arcuate ligament can cause postprandial epigastric pain and weight loss."
+    },
+    {
+      "input": "In the Cardiovascular System, the left anterior descending artery descends inside the anterior interventricular sulcus after branching from the left coronary artery. It is essential because it supplies oxygenated blood to the anterior left ventricle and anterior two-thirds of the interventricular septum. During clinical exams remember that occlusion frequently produces anterior wall myocardial infarction and severe left ventricular failure.",
+      "prediction": "revision note: the anterior cruciate ligament prevents retrograde from the left ventricle into the anterior abdominal and inguinal hernias. clinically, superior trunk trunk trunk trunk in the pancreatic of the pancreatic of the",
+      "reference": "Revision Note: left anterior descending artery (Cardiovascular System): supplies oxygenated blood to the anterior left ventricle and anterior two-thirds of the interventricular septum. Key clinical note: occlusion frequently produces anterior wall myocardial infarction and severe left ventricular failure."
+    }
+  ]
+}

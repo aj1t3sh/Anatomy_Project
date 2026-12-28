@@ -1,0 +1,326 @@
+[
+  {
+    "question": "Analyze the clinical consequence of pathology involving the juxtaglomerular apparatus.",
+    "body_system": "Renal System",
+    "difficulty": "Advanced",
+    "structure": "juxtaglomerular apparatus"
+  },
+  {
+    "question": "Explain the functional anatomy of the carpal tunnel during physiological stress.",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Intermediate",
+    "structure": "carpal tunnel"
+  },
+  {
+    "question": "Correlate the anatomy of the paranasal sinuses (pneumatic skull cavities) with its clinical presentation.",
+    "body_system": "Respiratory System",
+    "difficulty": "Intermediate",
+    "structure": "paranasal sinuses"
+  },
+  {
+    "question": "Explain the functional anatomy of the celiac trunk during physiological stress.",
+    "body_system": "Digestive System",
+    "difficulty": "Intermediate",
+    "structure": "celiac trunk"
+  },
+  {
+    "question": "Describe the key relations of the achilles tendon (calcaneal tendon).",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Basic",
+    "structure": "achilles tendon"
+  },
+  {
+    "question": "Differentiate structural vulnerability and clinical signs affecting the jejunum.",
+    "body_system": "Digestive System",
+    "difficulty": "Advanced",
+    "structure": "jejunum"
+  },
+  {
+    "question": "Describe the anatomical relations and clinical importance of the right main bronchus.",
+    "body_system": "Respiratory System",
+    "difficulty": "Intermediate",
+    "structure": "right main bronchus"
+  },
+  {
+    "question": "Explain how the structure of the proximal convoluted tubule supports its function.",
+    "body_system": "Renal System",
+    "difficulty": "Intermediate",
+    "structure": "proximal convoluted tubule"
+  },
+  {
+    "question": "Correlate the anatomy of the brachial plexus (upper limb nerve network) with its clinical presentation.",
+    "body_system": "Nervous System",
+    "difficulty": "Intermediate",
+    "structure": "brachial plexus"
+  },
+  {
+    "question": "Describe the anatomical relations and clinical importance of the celiac trunk.",
+    "body_system": "Digestive System",
+    "difficulty": "Intermediate",
+    "structure": "celiac trunk"
+  },
+  {
+    "question": "Where is the tricuspid valve located and what is its main role?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "tricuspid valve"
+  },
+  {
+    "question": "What is the primary anatomical function of the sinoatrial node?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "sinoatrial node"
+  },
+  {
+    "question": "Explain how the structure of the mitral valve supports its function.",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Intermediate",
+    "structure": "mitral valve"
+  },
+  {
+    "question": "Which system includes the intervertebral disc that absorbs axial compressive shock and allows controlled flexion, extension, and rotation between vertebrae?",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Intermediate",
+    "structure": "intervertebral disc"
+  },
+  {
+    "question": "How does the urinary bladder contribute to normal body function?",
+    "body_system": "Renal System",
+    "difficulty": "Basic",
+    "structure": "urinary bladder"
+  },
+  {
+    "question": "Where is the achilles tendon located and what is its main role?",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Basic",
+    "structure": "achilles tendon"
+  },
+  {
+    "question": "Explain the structure and function of the urinary bladder.",
+    "body_system": "Renal System",
+    "difficulty": "Basic",
+    "structure": "urinary bladder"
+  },
+  {
+    "question": "Describe the key relations of the cerebellum (hindbrain coordinator).",
+    "body_system": "Nervous System",
+    "difficulty": "Basic",
+    "structure": "cerebellum"
+  },
+  {
+    "question": "Which system includes the vermiform appendix that serves as a reservoir of gut-associated lymphoid tissue and beneficial intestinal microbiota?",
+    "body_system": "Digestive System",
+    "difficulty": "Intermediate",
+    "structure": "vermiform appendix"
+  },
+  {
+    "question": "Which system includes the sinoatrial node that initiates spontaneous electrical impulses that set the normal sinus rhythm of the heart?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "sinoatrial node"
+  },
+  {
+    "question": "Which system includes the circle of willis that creates collateral anastomoses between the internal carotid and vertebrobasilar circulations?",
+    "body_system": "Nervous System",
+    "difficulty": "Intermediate",
+    "structure": "circle of willis"
+  },
+  {
+    "question": "Which system includes the interventricular septum that separates oxygenated blood in the left ventricle from deoxygenated blood in the right ventricle?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Intermediate",
+    "structure": "interventricular septum"
+  },
+  {
+    "question": "Where is the sciatic nerve located and what is its main role?",
+    "body_system": "Nervous System",
+    "difficulty": "Basic",
+    "structure": "sciatic nerve"
+  },
+  {
+    "question": "Outline the blood supply or neural connections and significance of the glomerulus.",
+    "body_system": "Renal System",
+    "difficulty": "Intermediate",
+    "structure": "glomerulus"
+  },
+  {
+    "question": "How does the diaphragm contribute to normal body function?",
+    "body_system": "Respiratory System",
+    "difficulty": "Basic",
+    "structure": "diaphragm"
+  },
+  {
+    "question": "Describe the anatomical relations and clinical importance of the pancreas.",
+    "body_system": "Digestive System",
+    "difficulty": "Intermediate",
+    "structure": "pancreas"
+  },
+  {
+    "question": "Which system includes the duodenum that neutralizes acidic gastric chyme and mixes it with bile and pancreatic enzymes for chemical digestion?",
+    "body_system": "Digestive System",
+    "difficulty": "Advanced",
+    "structure": "duodenum"
+  },
+  {
+    "question": "Explain how the structure of the internal urethral sphincter supports its function.",
+    "body_system": "Renal System",
+    "difficulty": "Intermediate",
+    "structure": "internal urethral sphincter"
+  },
+  {
+    "question": "Correlate the anatomy of the celiac trunk (foregut arterial axis) with its clinical presentation.",
+    "body_system": "Digestive System",
+    "difficulty": "Intermediate",
+    "structure": "celiac trunk"
+  },
+  {
+    "question": "Correlate the anatomy of the pleural cavity (intrapleural space) with its clinical presentation.",
+    "body_system": "Respiratory System",
+    "difficulty": "Intermediate",
+    "structure": "pleural cavity"
+  },
+  {
+    "question": "Synthesize the relations and pathological correlations of the coronary sinus.",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Advanced",
+    "structure": "coronary sinus"
+  },
+  {
+    "question": "Explain how the structure of the internal capsule supports its function.",
+    "body_system": "Nervous System",
+    "difficulty": "Intermediate",
+    "structure": "internal capsule"
+  },
+  {
+    "question": "Which system includes the facial nerve that innervates muscles of facial expression, carries anterior tongue taste, and drives lacrimation and salivation?",
+    "body_system": "Nervous System",
+    "difficulty": "Advanced",
+    "structure": "facial nerve"
+  },
+  {
+    "question": "What is the primary anatomical function of the esophagus?",
+    "body_system": "Digestive System",
+    "difficulty": "Basic",
+    "structure": "esophagus"
+  },
+  {
+    "question": "Explain the diagnostic significance of anatomical changes at the pulmonary hilum.",
+    "body_system": "Respiratory System",
+    "difficulty": "Advanced",
+    "structure": "pulmonary hilum"
+  },
+  {
+    "question": "What is the primary anatomical function of the epiglottis?",
+    "body_system": "Respiratory System",
+    "difficulty": "Basic",
+    "structure": "epiglottis"
+  },
+  {
+    "question": "Explain the functional anatomy of the renal cortex during physiological stress.",
+    "body_system": "Renal System",
+    "difficulty": "Intermediate",
+    "structure": "renal cortex"
+  },
+  {
+    "question": "Describe the anatomical relations and clinical importance of the deltoid muscle.",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Intermediate",
+    "structure": "deltoid muscle"
+  },
+  {
+    "question": "Which system includes the deltoid muscle that abducts the arm from 15 to 90 degrees and assists flexion and extension of the glenohumeral joint?",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Intermediate",
+    "structure": "deltoid muscle"
+  },
+  {
+    "question": "What is the primary anatomical function of the pulmonary trunk?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "pulmonary trunk"
+  },
+  {
+    "question": "Differentiate structural vulnerability and clinical signs affecting the facial nerve.",
+    "body_system": "Nervous System",
+    "difficulty": "Advanced",
+    "structure": "facial nerve"
+  },
+  {
+    "question": "How does the epiglottis contribute to normal body function?",
+    "body_system": "Respiratory System",
+    "difficulty": "Basic",
+    "structure": "epiglottis"
+  },
+  {
+    "question": "Explain the diagnostic significance of anatomical changes at the renal vein.",
+    "body_system": "Renal System",
+    "difficulty": "Advanced",
+    "structure": "renal vein"
+  },
+  {
+    "question": "What is the primary anatomical function of the tricuspid valve?",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "tricuspid valve"
+  },
+  {
+    "question": "Correlate the anatomy of the proximal convoluted tubule (pct renal segment) with its clinical presentation.",
+    "body_system": "Renal System",
+    "difficulty": "Intermediate",
+    "structure": "proximal convoluted tubule"
+  },
+  {
+    "question": "Explain the functional anatomy of the intervertebral disc during physiological stress.",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Intermediate",
+    "structure": "intervertebral disc"
+  },
+  {
+    "question": "Which system includes the pleural cavity that maintains negative intrapleural pressure and holds lubricating serous fluid so lungs glide smoothly?",
+    "body_system": "Respiratory System",
+    "difficulty": "Intermediate",
+    "structure": "pleural cavity"
+  },
+  {
+    "question": "Where is the esophagus located and what is its main role?",
+    "body_system": "Digestive System",
+    "difficulty": "Basic",
+    "structure": "esophagus"
+  },
+  {
+    "question": "Describe the key relations of the sinoatrial node (pacemaker node).",
+    "body_system": "Cardiovascular System",
+    "difficulty": "Basic",
+    "structure": "sinoatrial node"
+  },
+  {
+    "question": "Describe the anatomical relations and clinical importance of the pleural cavity.",
+    "body_system": "Respiratory System",
+    "difficulty": "Intermediate",
+    "structure": "pleural cavity"
+  },
+  {
+    "question": "Explain how the structure of the circle of willis supports its function.",
+    "body_system": "Nervous System",
+    "difficulty": "Intermediate",
+    "structure": "circle of willis"
+  },
+  {
+    "question": "Where is the cerebellum located and what is its main role?",
+    "body_system": "Nervous System",
+    "difficulty": "Basic",
+    "structure": "cerebellum"
+  },
+  {
+    "question": "Predict the deficit when the meniscus (knee fibrocartilage cushion) is injured or obstructed.",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Advanced",
+    "structure": "meniscus"
+  },
+  {
+    "question": "Which system includes the sternocleidomastoid that flexes the neck bilaterally and rotates the chin toward the opposite side when contracting unilaterally?",
+    "body_system": "Musculoskeletal System",
+    "difficulty": "Basic",
+    "structure": "sternocleidomastoid"
+  }
+]

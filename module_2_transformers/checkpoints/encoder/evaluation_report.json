@@ -1,0 +1,119 @@
+{
+  "model_name": "AnatomyEncoderClassifier (Encoder-Only Transformer)",
+  "architecture": "Multi-Head Self-Attention + Sinusoidal PE + Pre-LN FFN + Dual Classification Heads",
+  "device": "cpu",
+  "parameters": 200457,
+  "vocab_size": 519,
+  "training_duration_seconds": 3.91,
+  "final_train_loss": 0.0166,
+  "best_val_loss": 0.1019,
+  "test_metrics": {
+    "body_system": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      ],
+      "labels": [
+        "Cardiovascular System",
+        "Digestive System",
+        "Musculoskeletal System",
+        "Nervous System",
+        "Renal System",
+        "Respiratory System"
+      ]
+    },
+    "difficulty": {
+      "accuracy": 0.8519,
+      "precision": 0.8915,
+      "recall": 0.8443,
+      "f1": 0.8561
+    }
+  },
+  "sample_predictions": [
+    {
+      "input": "Analyze the clinical consequence of pathology involving the juxtaglomerular apparatus.",
+      "expected_body_system": "Renal System",
+      "predicted_body_system": "Renal System",
+      "expected_difficulty": "Advanced",
+      "predicted_difficulty": "Advanced"
+    },
+    {
+      "input": "Explain the functional anatomy of the carpal tunnel during physiological stress.",
+      "expected_body_system": "Musculoskeletal System",
+      "predicted_body_system": "Musculoskeletal System",
+      "expected_difficulty": "Intermediate",
+      "predicted_difficulty": "Intermediate"
+    },
+    {
+      "input": "Correlate the anatomy of the paranasal sinuses (pneumatic skull cavities) with its clinical presentation.",
+      "expected_body_system": "Respiratory System",
+      "predicted_body_system": "Respiratory System",
+      "expected_difficulty": "Intermediate",
+      "predicted_difficulty": "Intermediate"
+    },
+    {
+      "input": "Explain the functional anatomy of the celiac trunk during physiological stress.",
+      "expected_body_system": "Digestive System",
+      "predicted_body_system": "Digestive System",
+      "expected_difficulty": "Intermediate",
+      "predicted_difficulty": "Intermediate"
+    },
+    {
+      "input": "Describe the key relations of the achilles tendon (calcaneal tendon).",
+      "expected_body_system": "Musculoskeletal System",
+      "predicted_body_system": "Musculoskeletal System",
+      "expected_difficulty": "Basic",
+      "predicted_difficulty": "Basic"
+    }
+  ]
+}

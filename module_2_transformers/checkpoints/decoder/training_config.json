@@ -1,0 +1,15 @@
+{
+  "d_model": 128,
+  "n_layers": 3,
+  "n_heads": 4,
+  "d_ff": 256,
+  "max_len": 64,
+  "dropout": 0.12,
+  "learning_rate": 0.0025,
+  "batch_size": 16,
+  "epochs": 55,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss_function": "Causal CrossEntropyLoss (next-token prediction)",
+  "seed": 42
+}

@@ -1,0 +1,15 @@
+{
+  "body_systems": [
+    "Cardiovascular System",
+    "Digestive System",
+    "Musculoskeletal System",
+    "Nervous System",
+    "Renal System",
+    "Respiratory System"
+  ],
+  "difficulties": [
+    "Basic",
+    "Intermediate",
+    "Advanced"
+  ]
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "context": "The student correctly identified the location and relations of the interventricular septum.",
+    "followup": "What hemodynamic shunt develops across an unrepaired membranous ventricular septal defect?",
+    "body_system": "Cardiovascular System",
+    "structure": "interventricular septum"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the gallbladder.",
+    "followup": "Which gastrointestinal hormone triggers gallbladder contraction after a fatty meal?",
+    "body_system": "Digestive System",
+    "structure": "gallbladder"
+  },
+  {
+    "context": "The candidate outlined how the sciatic nerve supplies motor innervation to the posterior thigh and entire lower leg and foot via its terminal branches.",
+    "followup": "Which muscular weakness results when the common fibular component of the sciatic nerve is damaged?",
+    "body_system": "Nervous System",
+    "structure": "sciatic nerve"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the loop of henle.",
+    "followup": "How does inhibiting the thick ascending limb impair the kidney's ability to concentrate urine?",
+    "body_system": "Renal System",
+    "structure": "loop of henle"
+  },
+  {
+    "context": "During the viva, the student described the achilles tendon and its calcaneal tendon.",
+    "followup": "What physical examination sign confirms complete rupture of the calcaneal tendon?",
+    "body_system": "Musculoskeletal System",
+    "structure": "achilles tendon"
+  },
+  {
+    "context": "During the viva, the student described the vermiform appendix and its cecal lymphoid pouch.",
+    "followup": "Why does early appendicitis pain start periumbilically before localizing to the right lower quadrant?",
+    "body_system": "Digestive System",
+    "structure": "vermiform appendix"
+  },
+  {
+    "context": "The candidate outlined how the portal vein delivers nutrient-rich venous blood from the gastrointestinal tract and spleen to the hepatic sinusoids.",
+    "followup": "Which two major venous trunks unite behind the pancreatic neck to form the portal vein?",
+    "body_system": "Digestive System",
+    "structure": "portal vein"
+  },
+  {
+    "context": "The student explained the function of the trachea.",
+    "followup": "What clinical condition causes the trachea to shift toward the contralateral hemithorax?",
+    "body_system": "Respiratory System",
+    "structure": "trachea"
+  },
+  {
+    "context": "During the viva, the student described the right main bronchus and its right primary bronchus.",
+    "followup": "Why are aspirated foreign objects more likely to enter the right bronchial tree?",
+    "body_system": "Respiratory System",
+    "structure": "right main bronchus"
+  },
+  {
+    "context": "The student explained the function of the paranasal sinuses.",
+    "followup": "Why is the maxillary sinus particularly prone to fluid retention and recurrent infection?",
+    "body_system": "Respiratory System",
+    "structure": "paranasal sinuses"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the cerebellum.",
+    "followup": "Why do cerebellar hemisphere lesions cause coordination deficits on the ipsilateral side of the body?",
+    "body_system": "Nervous System",
+    "structure": "cerebellum"
+  },
+  {
+    "context": "During the viva, the student described the internal capsule and its subcortical white matter tract.",
+    "followup": "What neurological deficit results from a lacunar stroke in the posterior limb of the internal capsule?",
+    "body_system": "Nervous System",
+    "structure": "internal capsule"
+  },
+  {
+    "context": "The candidate outlined how the anterior cruciate ligament prevents anterior translation of the tibia relative to the femur and limits excessive knee rotation.",
+    "followup": "What knee instability finding appears on physical examination after an anterior cruciate ligament tear?",
+    "body_system": "Musculoskeletal System",
+    "structure": "anterior cruciate ligament"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the celiac trunk.",
+    "followup": "Which three primary arterial branches arise directly from the celiac trunk?",
+    "body_system": "Digestive System",
+    "structure": "celiac trunk"
+  },
+  {
+    "context": "During the viva, the student described the corpus callosum and its interhemispheric commissure.",
+    "followup": "What functional consequence occurs when communication across the corpus callosum is interrupted?",
+    "body_system": "Nervous System",
+    "structure": "corpus callosum"
+  },
+  {
+    "context": "During the viva, the student described the femoral neck and its proximal femur neck.",
+    "followup": "Why do displaced femoral neck fractures carry a high risk of avascular necrosis?",
+    "body_system": "Musculoskeletal System",
+    "structure": "femoral neck"
+  },
+  {
+    "context": "During the viva, the student described the carpal tunnel and its wrist flexor canal.",
+    "followup": "Which hand muscles undergo wasting in prolonged untreated carpal tunnel syndrome?",
+    "body_system": "Musculoskeletal System",
+    "structure": "carpal tunnel"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the achilles tendon.",
+    "followup": "What physical examination sign confirms complete rupture of the calcaneal tendon?",
+    "body_system": "Musculoskeletal System",
+    "structure": "achilles tendon"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the jejunum.",
+    "followup": "How do the arterial arcades and vasa recta of the jejunum differ structurally from the ileum?",
+    "body_system": "Digestive System",
+    "structure": "jejunum"
+  },
+  {
+    "context": "The candidate outlined how the pulmonary trunk carries deoxygenated blood from the right ventricle to the left and right pulmonary arteries.",
+    "followup": "Why does a massive pulmonary embolus acutely elevate right ventricular afterload?",
+    "body_system": "Cardiovascular System",
+    "structure": "pulmonary trunk"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the brachial plexus.",
+    "followup": "Which spinal nerve roots are injured in Erb-Duchenne palsy causing loss of shoulder abduction?",
+    "body_system": "Nervous System",
+    "structure": "brachial plexus"
+  },
+  {
+    "context": "The candidate outlined how the urinary bladder stores urine at low pressure using compliant detrusor muscle and expels it during coordinated micturition.",
+    "followup": "Which autonomic division drives detrusor contraction during voluntary emptying of the bladder?",
+    "body_system": "Renal System",
+    "structure": "urinary bladder"
+  },
+  {
+    "context": "The candidate outlined how the glomerulus generates protein-free plasma ultrafiltrate driven by hydrostatic pressure across the filtration barrier.",
+    "followup": "How does selective efferent arteriolar constriction affect glomerular filtration rate?",
+    "body_system": "Renal System",
+    "structure": "glomerulus"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the glomerulus.",
+    "followup": "How does selective efferent arteriolar constriction affect glomerular filtration rate?",
+    "body_system": "Renal System",
+    "structure": "glomerulus"
+  },
+  {
+    "context": "The student explained the function of the deltoid muscle.",
+    "followup": "What sensory loss accompanies axillary nerve injury after a proximal humeral fracture?",
+    "body_system": "Musculoskeletal System",
+    "structure": "deltoid muscle"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the paranasal sinuses.",
+    "followup": "Why is the maxillary sinus particularly prone to fluid retention and recurrent infection?",
+    "body_system": "Respiratory System",
+    "structure": "paranasal sinuses"
+  },
+  {
+    "context": "During the viva, the student described the mitral valve and its bicuspid valve.",
+    "followup": "What hemodynamic consequence occurs when the mitral valve fails to close completely during systole?",
+    "body_system": "Cardiovascular System",
+    "structure": "mitral valve"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the nephron.",
+    "followup": "What electrolyte and acid-base abnormalities appear as the number of functional nephrons declines?",
+    "body_system": "Renal System",
+    "structure": "nephron"
+  },
+  {
+    "context": "The student explained the function of the pulmonary trunk.",
+    "followup": "Why does a massive pulmonary embolus acutely elevate right ventricular afterload?",
+    "body_system": "Cardiovascular System",
+    "structure": "pulmonary trunk"
+  },
+  {
+    "context": "The candidate outlined how the facial nerve innervates muscles of facial expression, carries anterior tongue taste, and drives lacrimation and salivation.",
+    "followup": "How can you distinguish a lower motor neuron facial nerve lesion from a cortical stroke?",
+    "body_system": "Nervous System",
+    "structure": "facial nerve"
+  },
+  {
+    "context": "The student correctly identified the location and relations of the pulmonary hilum.",
+    "followup": "Which structures normally pass through the pulmonary hilum and contribute to hilar enlargement?",
+    "body_system": "Respiratory System",
+    "structure": "pulmonary hilum"
+  },
+  {
+    "context": "The student explained the function of the left anterior descending artery.",
+    "followup": "Which region of the interventricular septum becomes ischemic after proximal anterior descending artery occlusion?",
+    "body_system": "Cardiovascular System",
+    "structure": "left anterior descending artery"
+  },
+  {
+    "context": "The student explained the function of the nephron.",
+    "followup": "What electrolyte and acid-base abnormalities appear as the number of functional nephrons declines?",
+    "body_system": "Renal System",
+    "structure": "nephron"
+  },
+  {
+    "context": "The candidate outlined how the esophagus transports swallowed food boluses from the pharynx to the stomach via coordinated peristalsis.",
+    "followup": "What histological epithelial change occurs in the distal esophagus during chronic reflux injury?",
+    "body_system": "Digestive System",
+    "structure": "esophagus"
+  },
+  {
+    "context": "The candidate outlined how the paranasal sinuses lighten the facial skeleton, humidify inspired air, and contribute resonance to speech.",
+    "followup": "Why is the maxillary sinus particularly prone to fluid retention and recurrent infection?",
+    "body_system": "Respiratory System",
+    "structure": "paranasal sinuses"
+  },
+  {
+    "context": "During the viva, the student described the atrioventricular node and its av junction node.",
+    "followup": "Why does an abnormal delay at the atrioventricular node prolong the PR interval on an ECG?",
+    "body_system": "Cardiovascular System",
+    "structure": "atrioventricular node"
+  }
+]
