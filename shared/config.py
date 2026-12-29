@@ -30,8 +30,8 @@ class Settings(BaseSettings):
 
     # Google Gemini API
     gemini_api_key: str = ""
-    gemini_model_text: str = "gemini-2.5-flash"
-    gemini_model_multimodal: str = "gemini-2.5-flash"
+    gemini_model_text: str = "gemini-3.5-flash-lite"
+    gemini_model_multimodal: str = "gemini-3.5-flash-lite"
 
     # File upload constraints
     max_audio_size_mb: int = 25
